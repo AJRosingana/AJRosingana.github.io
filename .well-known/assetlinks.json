@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ajrosingana.pixelcomputebridge",
+      "sha256_cert_fingerprints": [
+        "F1:09:E9:5A:15:97:C5:79:0C:FD:28:55:0F:C0:42:20:89:BF:A8:FD:CF:9C:24:0B:77:9A:E0:11:65:EA:5D:79"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ajrosingana.refractaoverlay",
+      "sha256_cert_fingerprints": [
+        "F1:09:E9:5A:15:97:C5:79:0C:FD:28:55:0F:C0:42:20:89:BF:A8:FD:CF:9C:24:0B:77:9A:E0:11:65:EA:5D:79"
+      ]
+    }
+  }
+]
